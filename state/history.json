@@ -215,6 +215,42 @@
      "pages": 430
     }
    }
+  },
+  {
+   "week": "2026-W49",
+   "date": "2026-11-30T19:25:21+00:00",
+   "sites": {
+    "Hostaway": {
+     "new": 2,
+     "updated": 12,
+     "removed": 0,
+     "pages": 1351
+    },
+    "Hospitable": {
+     "new": 4,
+     "updated": 1,
+     "removed": 2,
+     "pages": 859
+    },
+    "OwnerRez": {
+     "new": 155,
+     "updated": 6,
+     "removed": 0,
+     "pages": 1366
+    },
+    "Lodgify": {
+     "new": 0,
+     "updated": 12,
+     "removed": 1,
+     "pages": 309
+    },
+    "Uplisting": {
+     "new": 5,
+     "updated": 20,
+     "removed": 1,
+     "pages": 436
+    }
+   }
   }
  ]
 }

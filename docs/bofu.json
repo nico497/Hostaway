@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Vacation rental and short-term rental property management software (channel manager, PMS, direct booking)",
   "you": "Hostaway",
-  "generated": "2026-11-23T18:24:23+00:00",
+  "generated": "2026-11-30T19:29:55+00:00",
   "state_updated": "2026-10-19T08:25:30+00:00",
   "repo": "nico497/Hostaway"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Hostaway",
-   "tracked": 1622,
-   "considered": 1045,
+   "tracked": 1627,
+   "considered": 1047,
    "own_pricing": "https://www.hostaway.com/pricing/",
    "hubs": [
     "https://www.hostaway.com/case-studies/",
@@ -50,8 +50,8 @@
   },
   {
    "name": "Hospitable",
-   "tracked": 889,
-   "considered": 889,
+   "tracked": 893,
+   "considered": 893,
    "own_pricing": "https://hospitable.com/pricing",
    "hubs": [
     "https://hospitable.com/compare"
@@ -59,8 +59,8 @@
   },
   {
    "name": "OwnerRez",
-   "tracked": 7961,
-   "considered": 1174,
+   "tracked": 8148,
+   "considered": 1254,
    "own_pricing": "https://www.ownerrez.com/pricing",
    "hubs": [
     "https://www.ownerrez.com/blog/reviews"
@@ -79,8 +79,8 @@
   },
   {
    "name": "Uplisting",
-   "tracked": 430,
-   "considered": 424,
+   "tracked": 437,
+   "considered": 428,
    "own_pricing": "https://www.uplisting.io/pricing",
    "hubs": [
     "https://www.uplisting.io/customers"
@@ -108,8 +108,8 @@
   "Beds24"
  ],
  "excluded": {
-  "webinars, glossary, events and category pages": 342,
-  "templated pages": 7179
+  "webinars, glossary, events and category pages": 428,
+  "templated pages": 7206
  },
  "pages": [
   {
@@ -160,6 +160,13 @@
    "site": "Hostaway",
    "url": "https://www.hostaway.com/case-studies/capital-jetset/",
    "path": "/case-studies/capital-jetset",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Hostaway",
+   "url": "https://www.hostaway.com/case-studies/catete-apartments/",
+   "path": "/case-studies/catete-apartments",
    "type": "case",
    "targets": []
   },
